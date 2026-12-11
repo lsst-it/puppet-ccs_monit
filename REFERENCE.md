@@ -127,4 +127,3 @@ Data type: `Integer[0]`
 Repeat webhook action every given number of cycles (0 means never).
 
 Default value: `288`
-
